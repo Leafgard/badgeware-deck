@@ -1,0 +1,9 @@
+# Only the code that runs on the Tufty is tracked. The case model and its tooling live next to it, untracked.
+/*
+!/.gitignore
+!/LICENSE
+!/LICENSE-pimoroni
+!/README.md
+!/app/
+app/**/__pycache__/
+secrets.py
