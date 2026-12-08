@@ -2,7 +2,7 @@
 
 A MicroPython app for the [Pimoroni Tufty 2350](https://shop.pimoroni.com/products/tufty-2350) that shows the live
 progress of a Bambu Lab printer: percentage, time left, layer, temperatures and stage, drawn as a small printer
-chamber that fills up as the print grows. The screen turns red when the printer reports an error.
+chamber that fills up as the print grows. The progress bar turns red when Bambuddy reports an error on the printer.
 
 The status comes from [Bambuddy](https://github.com/maziggy/bambuddy), a self-hosted server for Bambu Lab printers,
 over Wi-Fi. The app reads `GET /api/v1/printers/<id>/status` every 10 seconds.
